@@ -1,0 +1,26 @@
+Tendai Okafor
+tendai_o@yahoo.ca | 581-555-0105 | Québec City, QC
+https://www.linkedin.com/in/tendai-okafor-723 | Portfolio: tendaiokafor.dev
+
+PROFESSIONAL SUMMARY
+Results-driven Cybersecurity Analyst with 4 years of experience in Wireshark and Azure. Known for clear communication and reliable delivery.
+
+SKILLS
+Wireshark, Azure, Threat Modelling, PowerShell, ISO 27001, Nessus, Linux, Metasploit
+
+EXPERIENCE
+Privacy Analyst, Canadian Tire, Québec City    2025 - Present
+- Partnered with stakeholders to migrate legacy Wireshark workflows to Nessus.
+- Improved quality metrics by 42% through process redesign and Nessus dashboards.
+Privacy Analyst, Deloitte Canada, Edmonton    2023 - 2025
+- Improved quality metrics by 43% through process redesign and Wireshark dashboards.
+- Built and maintained PowerShell pipelines that reduced reporting time by 35%.
+
+EDUCATION
+M.Sc. Information Security, Humber Polytechnic, 2022
+
+CERTIFICATIONS
+CIPP/C
+
+REFERENCES
+Javier Ramírez, Manager, Deloitte Canada – (418) 555-0179 – javier_r@proton.me

@@ -1,0 +1,25 @@
+Marcel Fontaine
+marcel_f@gmail.com | (343) 555-0153 | Ottawa, ON
+LinkedIn: linkedin.com/in/marcel-fontaine-992 | GitHub: github.com/mfontaine
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 14 years of experience in Hadoop and Tableau. Known for clear communication and reliable delivery.
+
+SKILLS
+Hadoop, Tableau, AWS, Python, Kubernetes, Airflow, Docker, Databricks
+
+EXPERIENCE
+Data Analyst, BMO, Vancouver    2024 - Present
+- Partnered with stakeholders to migrate legacy Tableau workflows to Python.
+- Built and maintained AWS pipelines that reduced reporting time by 43%.
+Data Engineer, Manulife, Saskatoon    2021 - 2024
+- Built and maintained AWS pipelines that reduced reporting time by 27%.
+- Partnered with stakeholders to migrate legacy Databricks workflows to Docker.
+
+EDUCATION
+B.Sc. Computer Science, University of Ottawa, 2019
+
+CERTIFICATIONS
+Google Cloud Professional Data Engineer
+
+References available upon request.

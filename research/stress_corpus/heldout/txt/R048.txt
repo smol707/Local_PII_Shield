@@ -1,0 +1,32 @@
+Camila Vargas
+Email: camila_v@hotmail.com
+Phone: 519-555-0114
+Waterloo, ON
+
+PROFESSIONAL SUMMARY
+Results-driven Cybersecurity Analyst with 10 years of experience in NIST CSF and Burp Suite. Known for clear communication and reliable delivery.
+
+SKILLS
+NIST CSF, Burp Suite, Incident Response, Azure, Threat Modelling, Linux, CrowdStrike, Okta, Nessus
+
+EXPERIENCE
+Cybersecurity Analyst, Shopify, Halifax    2025 - Present
+- Built and maintained Burp Suite pipelines that reduced reporting time by 33%.
+- Act as primary point of contact between operations and the Linux team.
+SOC Analyst, Kinaxis, Saskatoon    2021 - 2025
+- Built and maintained Nessus pipelines that reduced reporting time by 19%.
+- Mentored 5 junior colleagues and documented best practices for Okta.
+Cybersecurity Analyst, Bombardier, Québec City    2020 - 2021
+- Automated recurring tasks with Burp Suite, saving roughly 6 hours per week.
+- Partnered with stakeholders to migrate legacy Burp Suite workflows to Incident Response.
+
+EDUCATION
+Diploma, Cybersecurity, University of Calgary, 2020
+
+CERTIFICATIONS
+CISSP
+
+LANGUAGES
+Fluent in Yoruba
+
+References available upon request.
