@@ -1,0 +1,29 @@
+Thanh Liu
+Email: thanh.liu@gmail.com
+Phone: (778) 555-0117
+1045 College Drive, Vancouver, BC V0K 9V3
+
+PROFESSIONAL SUMMARY
+Results-driven Software Developer with 2 years of experience in Node.js and Flask. Known for clear communication and reliable delivery.
+
+SKILLS
+Node.js, Flask, Jest, PostgreSQL, Figma, Jira, Kubernetes, React
+
+EXPERIENCE
+Software Developer, KPMG Canada, Québec City    Sep 2023 – Present
+- Automated recurring tasks with Node.js, saving roughly 4 hours per week.
+- Led a team of 6 using React and Jira to deliver a client-facing project on schedule.
+Software Engineer II, Bluewater Health, Québec City    2021 - 2023
+- Partnered with stakeholders to migrate legacy Jest workflows to React.
+- Automated recurring tasks with Node.js, saving roughly 4 hours per week.
+
+EDUCATION
+B.Eng. Computer Engineering, University of Ottawa, 2020
+
+CERTIFICATIONS
+Certified Kubernetes Application Developer
+
+LANGUAGES
+Bilingual: English and French
+
+References available upon request.

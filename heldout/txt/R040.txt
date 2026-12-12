@@ -1,0 +1,28 @@
+Kwame Asante
+kwameasante92@outlook.com | (905) 555-0158 | Mississauga, ON
+SIN: 103-074-779
+
+PROFESSIONAL SUMMARY
+Results-driven Software Developer with 4 years of experience in Java and Go. Known for clear communication and reliable delivery.
+
+SKILLS
+Java, Go, Node.js, Git, TypeScript, Django, Rust, Figma, Jira
+
+EXPERIENCE
+Software Developer, Bombardier, Calgary    Jul 2022 – Present
+- Led a team of 5 using Jira and Figma to deliver a client-facing project on schedule.
+- Built and maintained Figma pipelines that reduced reporting time by 34%.
+Full Stack Developer, Rogers, Waterloo    Oct 2018 – Feb 2022
+- Partnered with stakeholders to migrate legacy Git workflows to Java.
+- Act as primary point of contact between operations and the Jira team.
+
+EDUCATION
+Diploma, Computer Programming, Ontario Tech University, 2016
+
+CERTIFICATIONS
+AWS Certified Developer
+
+VOLUNTEERING
+Volunteer, Muslim Students' Association
+
+References available upon request.

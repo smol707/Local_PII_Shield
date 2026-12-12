@@ -1,0 +1,29 @@
+Thandiwe Okafor
+thandiweokafor92@hotmail.com | +1 581 555 0136 | 644 Victoria St, Québec City, QC G6P 2E6
+https://www.linkedin.com/in/thandiwe-okafor-311 | GitHub: github.com/tokafor
+
+PROFESSIONAL SUMMARY
+Results-driven Cybersecurity Analyst with 3 years of experience in Burp Suite and Linux. Known for clear communication and reliable delivery.
+
+SKILLS
+Burp Suite, Linux, Python, PowerShell, ISO 27001, Splunk, Incident Response, Metasploit, Threat Modelling
+
+EXPERIENCE
+Security Engineer, Telus, Québec City    Sep 2022 – Present
+- Led a team of 7 using Burp Suite and Linux to deliver a client-facing project on schedule.
+- Act as primary point of contact between operations and the Linux team.
+Privacy Analyst, Canadian Tire, Toronto    Jan 2019 – May 2022
+- Led a team of 4 using ISO 27001 and Metasploit to deliver a client-facing project on schedule.
+- Act as primary point of contact between operations and the Python team.
+
+EDUCATION
+M.Sc. Information Security, University of Ottawa, 2017
+
+CERTIFICATIONS
+CompTIA Security+
+
+VOLUNTEERING
+Volunteer, Muslim Students' Association
+
+REFERENCES
+Dr. Mei-Ling Park, Manager, Canadian Tire – +1 418 555 0178 – mei-ling_p@yahoo.ca

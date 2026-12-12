@@ -1,0 +1,28 @@
+VALENTINA HERNÁNDEZ
+Email: valentinahernandez99@yahoo.ca
+Phone: (780) 555-0119
+Edmonton, AB T8E7A0
+LinkedIn: https://www.linkedin.com/in/valentina-hernandez-118
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 10 years of experience in Kafka and Jenkins. Known for clear communication and reliable delivery.
+
+SKILLS
+Kafka, Jenkins, AWS, Hadoop, Terraform, dbt, Python, Spark, Databricks
+
+EXPERIENCE
+Senior Data Engineer, Desjardins, Mississauga    Aug 2025 – Present
+- Act as primary point of contact between operations and the Spark team.
+- Partnered with stakeholders to migrate legacy Terraform workflows to AWS.
+Analytics Engineer, Aurora Systems Inc., Edmonton    2023 - 2025
+- Partnered with stakeholders to migrate legacy Databricks workflows to Spark.
+- Act as primary point of contact between operations and the Jenkins team.
+
+EDUCATION
+M.Sc. Data Science, University of Alberta, 2021
+
+CERTIFICATIONS
+Databricks Certified Associate
+
+LANGUAGES
+Native Spanish speaker

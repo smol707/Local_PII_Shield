@@ -1,0 +1,25 @@
+Oluwaseun Moyo
+oluwaseun_m@outlook.com | 438-555-0182 | Montréal, QC
+https://linkedin.com/in/oluwaseun-moyo-527 | GitHub: github.com/omoyo
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 11 years of experience in Kubernetes and Snowflake. Known for clear communication and reliable delivery.
+
+SKILLS
+Kubernetes, Snowflake, Docker, Spark, AWS, Airflow, Databricks, Terraform
+
+EXPERIENCE
+Senior Data Engineer, OpenText, Calgary    Jan 2022 – Present
+- Mentored 7 junior colleagues and documented best practices for Kubernetes.
+- Built and maintained Spark pipelines that reduced reporting time by 14%.
+Analytics Engineer, Ceridian, Mississauga    2020 - 2022
+- Built and maintained Docker pipelines that reduced reporting time by 17%.
+- Act as primary point of contact between operations and the Kubernetes team.
+
+EDUCATION
+B.Eng. Software Engineering, Seneca Polytechnic, 2019
+
+CERTIFICATIONS
+Google Cloud Professional Data Engineer
+
+References available upon request.

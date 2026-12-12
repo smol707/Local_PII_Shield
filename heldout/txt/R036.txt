@@ -1,0 +1,30 @@
+Mateo Vargas
+Email: mvargas@outlook.com
+Phone: (905) 555-0171
+Mississauga, ON
+https://linkedin.com/in/mateo-vargas-823 | GitHub: github.com/mvargas
+
+PROFESSIONAL SUMMARY
+Mateo is a Software Developer with 11 years of experience in Go and Redis. Known for clear communication and reliable delivery.
+
+SKILLS
+Go, Redis, PostgreSQL, TypeScript, Figma, React, Flask, Java, Jest, Docker, Jira
+
+EXPERIENCE
+Software Engineer II, Wealthsimple, Ottawa    2022 - Present
+- Led a team of 7 using React and Docker to deliver a client-facing project on schedule.
+- Mentored 4 junior colleagues and documented best practices for Docker.
+Backend Engineer, Canadian Tire, Waterloo    2021 - 2022
+- Automated recurring tasks with Figma, saving roughly 3 hours per week.
+- Improved quality metrics by 25% through process redesign and Go dashboards.
+
+EDUCATION
+B.Sc. Computer Science, Seneca Polytechnic, 2021
+
+CERTIFICATIONS
+Oracle Certified Professional Java
+
+VOLUNTEERING
+Member, Indigenous STEM Circle
+
+References available upon request.

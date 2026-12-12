@@ -1,0 +1,33 @@
+Arjun Chaudhry
+achaudhry@hotmail.com
+306.555.0175
+Saskatoon, SK
+Portfolio: arjunchaudhry.dev
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 9 years of experience in Python and Snowflake. Known for clear communication and reliable delivery.
+
+SKILLS
+Python, Snowflake, Looker, Databricks, Hadoop, dbt, Docker, Airflow
+
+EXPERIENCE
+Analytics Engineer, Granite Peak Consulting, Winnipeg    Jan 2022 – Present
+- Improved quality metrics by 40% through process redesign and Python dashboards.
+- Partnered with stakeholders to migrate legacy Hadoop workflows to Looker.
+Senior Data Engineer, Loblaw Companies, Ottawa    Aug 2018 – May 2022
+- Act as primary point of contact between operations and the Python team.
+- Led a team of 6 using Docker and Python to deliver a client-facing project on schedule.
+Analytics Engineer, OpenText, Waterloo    2016 - 2018
+- Built and maintained Looker pipelines that reduced reporting time by 14%.
+- Led a team of 2 using Hadoop and dbt to deliver a client-facing project on schedule.
+
+EDUCATION
+B.Sc. Computer Science, Humber Polytechnic, 2015
+
+CERTIFICATIONS
+Databricks Certified Associate
+
+VOLUNTEERING
+Volunteer, Newcomer Women's Services
+
+References available upon request.

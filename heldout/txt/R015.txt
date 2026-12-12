@@ -1,0 +1,26 @@
+Ji-yeon Liu
+Email: ji-yeon.liu@icloud.com
+Phone: 778 555 0161
+Vancouver, BC
+
+PROFESSIONAL SUMMARY
+Results-driven Cybersecurity Analyst with 14 years of experience in Threat Modelling and ISO 27001. Known for clear communication and reliable delivery.
+
+SKILLS
+Threat Modelling, ISO 27001, Incident Response, Nessus, PowerShell, Metasploit, CrowdStrike, Okta, Wireshark, NIST CSF, Linux
+
+EXPERIENCE
+Security Engineer, Canadian Tire, Winnipeg    2022 - Present
+- Improved quality metrics by 11% through process redesign and Linux dashboards.
+- Built and maintained Threat Modelling pipelines that reduced reporting time by 21%.
+SOC Analyst, Scotiabank, Toronto    2021 - 2022
+- Improved quality metrics by 22% through process redesign and NIST CSF dashboards.
+- Automated recurring tasks with CrowdStrike, saving roughly 2 hours per week.
+
+EDUCATION
+Diploma, Cybersecurity, Concordia University, 2021
+
+CERTIFICATIONS
+GIAC GCIH
+
+References available upon request.

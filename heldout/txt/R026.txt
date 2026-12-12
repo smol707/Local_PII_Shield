@@ -1,0 +1,31 @@
+Vikram Iyer
+viyer@proton.me
+(780) 555-0151
+30 Rideau Avenue, Edmonton, AB T4M4R3
+LinkedIn: https://www.linkedin.com/in/vikram-iyer-409 | GitHub: github.com/viyer
+
+PROFESSIONAL SUMMARY
+Results-driven Cybersecurity Analyst with 11 years of experience in Splunk and Azure. Known for clear communication and reliable delivery.
+
+SKILLS
+Splunk, Azure, Threat Modelling, ISO 27001, Okta, Wireshark, Burp Suite, Nessus, Python
+
+EXPERIENCE
+Privacy Analyst, Air Canada, Halifax    2023 - Present
+- Automated recurring tasks with Python, saving roughly 8 hours per week.
+- Improved quality metrics by 44% through process redesign and Threat Modelling dashboards.
+Privacy Analyst, Hydro One, Québec City    Sep 2021 – Aug 2023
+- Act as primary point of contact between operations and the Azure team.
+- Mentored 4 junior colleagues and documented best practices for Python.
+
+EDUCATION
+B.Sc. Cybersecurity, University of Toronto, 2019
+
+CERTIFICATIONS
+CISSP
+
+LANGUAGES
+Fluent in Hindi and Urdu
+
+VOLUNTEERING
+Volunteer, Chinese Canadian Youth Centre

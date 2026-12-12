@@ -1,0 +1,33 @@
+Sanjay Nair
+snair@proton.me
++1 782 555 0192
+176 Albert Street, Halifax, NS B4R 7K2
+GitHub: github.com/snair
+
+PROFESSIONAL SUMMARY
+Results-driven Software Developer with 5 years of experience in Rails and Redis. Known for clear communication and reliable delivery.
+
+SKILLS
+Rails, Redis, React, Kubernetes, PostgreSQL, Java, Docker, Go, Figma
+
+EXPERIENCE
+Full Stack Developer, Loblaw Companies, Waterloo    2025 - Present
+- Built and maintained React pipelines that reduced reporting time by 28%.
+- Mentored 2 junior colleagues and documented best practices for PostgreSQL.
+Full Stack Developer, Bombardier, Halifax    May 2024 – Oct 2025
+- Act as primary point of contact between operations and the PostgreSQL team.
+- Automated recurring tasks with Java, saving roughly 4 hours per week.
+Full Stack Developer, Scotiabank, Ottawa    Jan 2020 – Jul 2024
+- Built and maintained PostgreSQL pipelines that reduced reporting time by 16%.
+- Improved quality metrics by 30% through process redesign and Kubernetes dashboards.
+
+EDUCATION
+B.Eng. Computer Engineering, Toronto Metropolitan University, 2019
+
+CERTIFICATIONS
+Oracle Certified Professional Java
+
+LANGUAGES
+Fluent in Hindi and Urdu
+
+References available upon request.

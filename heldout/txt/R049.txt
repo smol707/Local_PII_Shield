@@ -1,0 +1,29 @@
+KAREN MAYER
+karen.mayer@outlook.com | +1 825 555 0172 | Edmonton, AB
+linkedin.com/in/karen-mayer-407 | Portfolio: karenmayer.dev
+
+PROFESSIONAL SUMMARY
+Results-driven Software Developer with 5 years of experience in PostgreSQL and Rust. Known for clear communication and reliable delivery.
+
+SKILLS
+PostgreSQL, Rust, Django, Docker, Jira, Figma, React, Ruby, TypeScript, Jest
+
+EXPERIENCE
+Software Engineer II, Northbridge Labs, Ottawa    Jan 2022 – Present
+- Act as primary point of contact between operations and the Rust team.
+- Automated recurring tasks with TypeScript, saving roughly 4 hours per week.
+Full Stack Developer, Desjardins, Québec City    2020 - 2022
+- Automated recurring tasks with PostgreSQL, saving roughly 5 hours per week.
+- Mentored 2 junior colleagues and documented best practices for Rust.
+Backend Engineer, Ontario Health, Calgary    2018 - 2020
+- Led a team of 7 using Figma and Docker to deliver a client-facing project on schedule.
+- Act as primary point of contact between operations and the Jira team.
+
+EDUCATION
+B.Eng. Computer Engineering, Toronto Metropolitan University, 2016
+
+CERTIFICATIONS
+Oracle Certified Professional Java
+
+REFERENCES
+Ms. Zainab Al-Sayed, Manager, Ontario Health – 1-825-555-0145 – zainabal-sayed96@gmail.com

@@ -1,0 +1,31 @@
+Marcus Sullivan
+marcussullivan92@proton.me | +1 782 555 0188 | 2219 Lakeshore Road, Halifax, NS B6X 8A7
+GitHub: github.com/msullivan
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 14 years of experience in Python and Spark. Known for clear communication and reliable delivery.
+
+SKILLS
+Python, Spark, Kubernetes, Pandas, Hadoop, Jenkins, Kafka, dbt
+
+EXPERIENCE
+Senior Data Engineer, Deloitte Canada, Waterloo    2025 - Present
+- Partnered with stakeholders to migrate legacy Kafka workflows to Python.
+- Mentored 6 junior colleagues and documented best practices for Hadoop.
+Data Analyst, Hydro One, Montréal    Mar 2023 – Jun 2025
+- Act as primary point of contact between operations and the Spark team.
+- Led a team of 8 using dbt and Pandas to deliver a client-facing project on schedule.
+Data Engineer, Wealthsimple, Edmonton    Nov 2019 – Mar 2023
+- Mentored 2 junior colleagues and documented best practices for Kafka.
+- Partnered with stakeholders to migrate legacy Jenkins workflows to Spark.
+
+EDUCATION
+B.Sc. Computer Science, University of British Columbia, 2017
+
+CERTIFICATIONS
+Databricks Certified Associate
+
+LANGUAGES
+Fluent in Yoruba
+
+References available upon request.

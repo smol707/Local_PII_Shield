@@ -1,0 +1,34 @@
+RENÉE LABRECQUE
+renee_l@outlook.com | (289) 555-0147 | Mississauga, ON
+LinkedIn: https://linkedin.com/in/renee-labrecque-904
+
+PROFESSIONAL SUMMARY
+Results-driven Cybersecurity Analyst with 3 years of experience in ISO 27001 and Linux. Known for clear communication and reliable delivery.
+
+SKILLS
+ISO 27001, Linux, Incident Response, Wireshark, PowerShell, Azure, Python, CrowdStrike, Splunk
+
+EXPERIENCE
+Security Engineer, Maple Leaf Analytics, Ottawa    Nov 2024 – Present
+- Built and maintained Linux pipelines that reduced reporting time by 10%.
+- Improved quality metrics by 14% through process redesign and Linux dashboards.
+Security Engineer, Ontario Health, Calgary    2021 - 2024
+- Built and maintained CrowdStrike pipelines that reduced reporting time by 45%.
+- Led a team of 5 using Python and Splunk to deliver a client-facing project on schedule.
+Privacy Analyst, Desjardins, Calgary    Aug 2020 – Feb 2021
+- Automated recurring tasks with Wireshark, saving roughly 2 hours per week.
+- Act as primary point of contact between operations and the Splunk team.
+
+EDUCATION
+Diploma, Cybersecurity, Dalhousie University, 2018
+
+CERTIFICATIONS
+CISSP
+
+LANGUAGES
+Fluent in Punjabi and English
+
+VOLUNTEERING
+Organizer, Pride at Work Canada chapter
+
+References available upon request.
