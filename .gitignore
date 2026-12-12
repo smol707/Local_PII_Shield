@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+data/audit.jsonl
+data/uploads/
+reports/*.csv
+reports/*.json
+data/users.json
+data/users.tmp
+data/access_log.jsonl
