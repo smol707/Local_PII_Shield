@@ -1,0 +1,28 @@
+Yuki Tanaka (they/them)
+Email: yukitanaka89@proton.me
+Phone: 1-587-555-0151
+184 Granville Dr, Apt 1384, Calgary, AB T6X 3G6
+LinkedIn: https://linkedin.com/in/yuki-tanaka-498 | GitHub: github.com/ytanaka
+
+PROFESSIONAL SUMMARY
+Results-driven Software Developer with 6 years of experience in Git and Figma. Known for clear communication and reliable delivery.
+
+SKILLS
+Git, Figma, Jira, Flask, Java, GraphQL, Node.js, Kubernetes
+
+EXPERIENCE
+Full Stack Developer, RBC, Vancouver    2022 - Present
+- Improved quality metrics by 10% through process redesign and Kubernetes dashboards.
+- Mentored 7 junior colleagues and documented best practices for Kubernetes.
+Software Engineer II, Deloitte Canada, Mississauga    2020 - 2022
+- Built and maintained Node.js pipelines that reduced reporting time by 29%.
+- Mentored 6 junior colleagues and documented best practices for Jira.
+
+EDUCATION
+B.Eng. Computer Engineering, Toronto Metropolitan University, 2019
+
+CERTIFICATIONS
+AWS Certified Developer
+
+LANGUAGES
+Fluent in Hindi and Urdu

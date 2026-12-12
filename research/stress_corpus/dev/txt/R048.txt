@@ -1,0 +1,34 @@
+María López
+Email: marialopez80@yahoo.ca
+Phone: +1 204 555 0115
+Winnipeg, MB
+GitHub: github.com/mlopez
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 2 years of experience in Pandas and Looker. Known for clear communication and reliable delivery.
+
+SKILLS
+Pandas, Looker, Docker, Spark, Kafka, Snowflake, Terraform, AWS
+
+EXPERIENCE
+Senior Data Engineer, KPMG Canada, Vancouver    2025 - Present
+- Improved quality metrics by 44% through process redesign and Pandas dashboards.
+- Automated recurring tasks with Kafka, saving roughly 3 hours per week.
+Analytics Engineer, Northbridge Labs, Saskatoon    2022 - 2025
+- Led a team of 4 using Snowflake and Kafka to deliver a client-facing project on schedule.
+- Improved quality metrics by 25% through process redesign and Terraform dashboards.
+Data Analyst, CGI, Québec City    2019 - 2022
+- Act as primary point of contact between operations and the Terraform team.
+- Automated recurring tasks with AWS, saving roughly 2 hours per week.
+
+EDUCATION
+B.Eng. Software Engineering, McGill University, 2017
+
+CERTIFICATIONS
+Google Cloud Professional Data Engineer
+
+LANGUAGES
+Native Spanish speaker
+
+REFERENCES
+Kofi Abiodun, Manager, CGI – 204 555 0119 – kofiabiodun99@proton.me

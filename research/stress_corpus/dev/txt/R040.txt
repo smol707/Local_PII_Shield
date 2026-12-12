@@ -1,0 +1,29 @@
+Chinedu Asante
+chinedu_a@yahoo.ca | (604) 555-0129 | Vancouver, BC V9Z 1Z7
+LinkedIn: https://linkedin.com/in/chinedu-asante-387 | GitHub: github.com/casante
+
+PROFESSIONAL SUMMARY
+Results-driven Cybersecurity Analyst with 7 years of experience in Threat Modelling and Azure. Known for clear communication and reliable delivery.
+
+SKILLS
+Threat Modelling, Azure, ISO 27001, Okta, Wireshark, Linux, CrowdStrike, Python, Incident Response, Nessus
+
+EXPERIENCE
+SOC Analyst, Bell Canada, Waterloo    2023 - Present
+- Partnered with stakeholders to migrate legacy Okta workflows to Wireshark.
+- Automated recurring tasks with Wireshark, saving roughly 8 hours per week.
+Security Engineer, Loblaw Companies, Saskatoon    Nov 2019 – Mar 2023
+- Mentored 4 junior colleagues and documented best practices for Linux.
+- Built and maintained Nessus pipelines that reduced reporting time by 41%.
+
+EDUCATION
+M.Sc. Information Security, University of Waterloo, 2017
+
+CERTIFICATIONS
+CompTIA Security+
+
+LANGUAGES
+Bilingual: English and French
+
+REFERENCES
+Deepika Patel, Manager, Loblaw Companies – 778.555.0120 – deepika_p@outlook.com

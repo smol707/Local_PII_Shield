@@ -1,0 +1,31 @@
+Alexander Macdonald
+alexander_m@hotmail.com | 1-780-555-0128 | 776 Main Rd, Edmonton, AB T3M 3E2
+https://www.linkedin.com/in/alexander-macdonald-147 | GitHub: github.com/amacdonald | Portfolio: alexandermacdonald.dev
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 12 years of experience in Jenkins and AWS. Known for clear communication and reliable delivery.
+
+SKILLS
+Jenkins, AWS, Snowflake, dbt, Looker, Terraform, Hadoop, Spark, Tableau, Kafka, SQL
+
+EXPERIENCE
+Analytics Engineer, Hydro One, Ottawa    2024 - Present
+- Mentored 8 junior colleagues and documented best practices for AWS.
+- Built and maintained Snowflake pipelines that reduced reporting time by 22%.
+Analytics Engineer, Kinaxis, Ottawa    Jul 2021 – Sep 2024
+- Act as primary point of contact between operations and the Hadoop team.
+- Mentored 3 junior colleagues and documented best practices for Tableau.
+Data Engineer, Loblaw Companies, Saskatoon    2020 - 2021
+- Improved quality metrics by 23% through process redesign and Snowflake dashboards.
+- Built and maintained dbt pipelines that reduced reporting time by 12%.
+
+EDUCATION
+M.Sc. Data Science, York University, 2020
+
+CERTIFICATIONS
+Databricks Certified Associate
+
+LANGUAGES
+Fluent in Yoruba
+
+References available upon request.

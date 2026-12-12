@@ -1,0 +1,31 @@
+ANDRÉS GÓMEZ
+Email: andres_g@yahoo.ca
+Phone: +1 778 555 0120
+Vancouver, BC
+LinkedIn: https://linkedin.com/in/andres-gomez-772 | GitHub: github.com/agomez | Portfolio: andresgomez.dev
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 6 years of experience in Python and Hadoop. Known for clear communication and reliable delivery.
+
+SKILLS
+Python, Hadoop, Spark, Tableau, Databricks, AWS, dbt, Airflow, Pandas
+
+EXPERIENCE
+Data Analyst, Wealthsimple, Montréal    2025 - Present
+- Built and maintained dbt pipelines that reduced reporting time by 26%.
+- Partnered with stakeholders to migrate legacy Python workflows to dbt.
+Data Analyst, Deloitte Canada, Winnipeg    2023 - 2025
+- Act as primary point of contact between operations and the dbt team.
+- Improved quality metrics by 44% through process redesign and AWS dashboards.
+Data Analyst, TD Bank, Saskatoon    Jul 2021 – Jul 2023
+- Built and maintained Spark pipelines that reduced reporting time by 27%.
+- Led a team of 3 using Pandas and AWS to deliver a client-facing project on schedule.
+
+EDUCATION
+B.Eng. Software Engineering, York University, 2020
+
+CERTIFICATIONS
+Google Cloud Professional Data Engineer
+
+REFERENCES
+Mr. Tendai Eze, Manager, TD Bank – 1-778-555-0173 – tendai.eze@hotmail.com

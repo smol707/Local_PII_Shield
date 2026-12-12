@@ -1,0 +1,24 @@
+María Ramírez (they/them)
+Email: mariaramirez89@icloud.com
+Phone: 902 555 0182
+946 Rideau Dr, Halifax, NS B2V 2P5
+
+PROFESSIONAL SUMMARY
+Results-driven Software Developer with 4 years of experience in TypeScript and Jest. Known for clear communication and reliable delivery.
+
+SKILLS
+TypeScript, Jest, React, Django, Java, GraphQL, Jira, PostgreSQL, Ruby, Rails, Redis
+
+EXPERIENCE
+Software Engineer II, Hydro One, Vancouver    2022 - Present
+- Built and maintained Rails pipelines that reduced reporting time by 37%.
+- Automated recurring tasks with Java, saving roughly 6 hours per week.
+Full Stack Developer, Loblaw Companies, Toronto    2019 - 2022
+- Mentored 7 junior colleagues and documented best practices for PostgreSQL.
+- Improved quality metrics by 32% through process redesign and React dashboards.
+
+EDUCATION
+B.Eng. Computer Engineering, University of Waterloo, 2018
+
+CERTIFICATIONS
+AWS Certified Developer

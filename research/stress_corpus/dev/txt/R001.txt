@@ -1,0 +1,29 @@
+David Shaw
+david_s@outlook.com | 1-825-555-0196 | 11 Dundas St, Apt 502, Edmonton, AB T7A 7N3
+https://linkedin.com/in/david-shaw-924 | GitHub: github.com/dshaw
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 3 years of experience in Docker and Jenkins. Known for clear communication and reliable delivery.
+
+SKILLS
+Docker, Jenkins, Kafka, Kubernetes, Terraform, AWS, Looker, Spark, Python, Snowflake
+
+EXPERIENCE
+Analytics Engineer, TD Bank, Ottawa    Oct 2022 – Present
+- Automated recurring tasks with Terraform, saving roughly 6 hours per week.
+- Partnered with stakeholders to migrate legacy Docker workflows to Kubernetes.
+Analytics Engineer, Ontario Health, Saskatoon    2021 - 2022
+- Led a team of 7 using Kubernetes and Jenkins to deliver a client-facing project on schedule.
+- Automated recurring tasks with Terraform, saving roughly 6 hours per week.
+Data Engineer, Bluewater Health, Vancouver    May 2017 – May 2021
+- Built and maintained Snowflake pipelines that reduced reporting time by 33%.
+- Led a team of 7 using Kubernetes and Terraform to deliver a client-facing project on schedule.
+
+EDUCATION
+B.Eng. Software Engineering, Ontario Tech University, 2015
+
+CERTIFICATIONS
+AWS Certified Data Engineer
+
+VOLUNTEERING
+Member, Black Professionals in Tech Network

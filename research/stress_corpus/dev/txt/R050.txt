@@ -1,0 +1,34 @@
+Sanjay Chaudhry
+sanjaychaudhry90@yahoo.ca
+905 555 0123
+645 King Ave, Apt 639, Mississauga, ON L3G 5V0
+GitHub: github.com/schaudhry
+Date of Birth: 16/12/1992
+
+PROFESSIONAL SUMMARY
+Sanjay is a Data Engineer with 10 years of experience in Kubernetes and Jenkins. Known for clear communication and reliable delivery.
+
+SKILLS
+Kubernetes, Jenkins, Kafka, Airflow, Docker, Tableau, Databricks, Looker, SQL
+
+EXPERIENCE
+Analytics Engineer, Aurora Systems Inc., Montréal    Jun 2024 – Present
+- Automated recurring tasks with Databricks, saving roughly 2 hours per week.
+- Act as primary point of contact between operations and the Looker team.
+Data Engineer, Shopify, Saskatoon    2020 - 2024
+- Partnered with stakeholders to migrate legacy Kubernetes workflows to Airflow.
+- Built and maintained Databricks pipelines that reduced reporting time by 30%.
+Senior Data Engineer, TD Bank, Saskatoon    Jun 2019 – Aug 2020
+- Built and maintained Kafka pipelines that reduced reporting time by 35%.
+- Automated recurring tasks with Looker, saving roughly 5 hours per week.
+
+EDUCATION
+M.Sc. Data Science, Ontario Tech University, 2019
+
+CERTIFICATIONS
+Google Cloud Professional Data Engineer
+
+LANGUAGES
+Native Spanish speaker
+
+References available upon request.

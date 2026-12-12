@@ -1,0 +1,32 @@
+Abena Eze
+abena.eze@gmail.com | 825 555 0128 | 2018 Bloor St, Edmonton, AB T9M 2P6
+GitHub: github.com/aeze
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 15 years of experience in Snowflake and Python. Known for clear communication and reliable delivery.
+
+SKILLS
+Snowflake, Python, AWS, Jenkins, Tableau, Airflow, Terraform, Databricks, Spark, Looker, dbt
+
+EXPERIENCE
+Senior Data Engineer, RBC, Mississauga    2024 - Present
+- Partnered with stakeholders to migrate legacy Python workflows to Airflow.
+- Act as primary point of contact between operations and the Tableau team.
+Analytics Engineer, Bell Canada, Mississauga    2021 - 2024
+- Led a team of 5 using Spark and Jenkins to deliver a client-facing project on schedule.
+- Mentored 3 junior colleagues and documented best practices for AWS.
+Data Analyst, KPMG Canada, Edmonton    2017 - 2021
+- Act as primary point of contact between operations and the Spark team.
+- Automated recurring tasks with Snowflake, saving roughly 6 hours per week.
+
+EDUCATION
+B.Sc. Computer Science, Humber Polytechnic, 2015
+
+CERTIFICATIONS
+Google Cloud Professional Data Engineer
+
+LANGUAGES
+Fluent in Hindi and Urdu
+
+VOLUNTEERING
+Volunteer, Muslim Students' Association

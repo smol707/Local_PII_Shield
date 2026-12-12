@@ -1,0 +1,33 @@
+Haruto Li
+Email: haruto_l@proton.me
+Phone: 1-514-555-0141
+492 Victoria Crescent, Montréal, QC H1J 3A1
+LinkedIn: https://www.linkedin.com/in/haruto-li-286
+
+PROFESSIONAL SUMMARY
+Haruto is a Software Developer with 11 years of experience in Node.js and Docker. Known for clear communication and reliable delivery.
+
+SKILLS
+Node.js, Docker, PostgreSQL, Kubernetes, Git, Django, GraphQL, Figma, React
+
+EXPERIENCE
+Full Stack Developer, Telus, Halifax    Jun 2025 – Present
+- Improved quality metrics by 14% through process redesign and Docker dashboards.
+- Mentored 4 junior colleagues and documented best practices for PostgreSQL.
+Software Developer, Hydro One, Vancouver    2022 - 2025
+- Built and maintained Node.js pipelines that reduced reporting time by 45%.
+- Led a team of 8 using Django and React to deliver a client-facing project on schedule.
+Backend Engineer, Rogers, Winnipeg    Nov 2020 – Feb 2022
+- Mentored 4 junior colleagues and documented best practices for Git.
+- Partnered with stakeholders to migrate legacy Node.js workflows to Git.
+
+EDUCATION
+Diploma, Computer Programming, Concordia University, 2020
+
+CERTIFICATIONS
+Certified Kubernetes Application Developer
+
+VOLUNTEERING
+Volunteer, Muslim Students' Association
+
+References available upon request.

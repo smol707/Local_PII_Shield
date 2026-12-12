@@ -1,0 +1,31 @@
+Thandiwe Asante
+tasante@outlook.com | 418-555-0135 | 37 Bloor Street, Québec City, QC G8V 5H6
+GitHub: github.com/tasante
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 14 years of experience in Docker and Databricks. Known for clear communication and reliable delivery.
+
+SKILLS
+Docker, Databricks, Hadoop, dbt, Pandas, Jenkins, Airflow, SQL, Terraform, AWS, Tableau
+
+EXPERIENCE
+Senior Data Engineer, KPMG Canada, Montréal    2022 - Present
+- Improved quality metrics by 22% through process redesign and Jenkins dashboards.
+- Mentored 5 junior colleagues and documented best practices for Hadoop.
+Data Analyst, Bombardier, Winnipeg    Aug 2019 – Jan 2022
+- Mentored 7 junior colleagues and documented best practices for Pandas.
+- Improved quality metrics by 34% through process redesign and Jenkins dashboards.
+
+EDUCATION
+B.Eng. Software Engineering, Ontario Tech University, 2018
+
+CERTIFICATIONS
+Databricks Certified Associate
+
+LANGUAGES
+Native Spanish speaker
+
+VOLUNTEERING
+Volunteer, Muslim Students' Association
+
+References available upon request.

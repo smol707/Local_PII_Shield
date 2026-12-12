@@ -1,0 +1,33 @@
+Rania Saleh
+rsaleh@gmail.com
++1 226 555 0199
+2121 Main St, Waterloo, ON N2L 4R0
+Date of Birth: 03/01/1992
+
+PROFESSIONAL SUMMARY
+Results-driven Cybersecurity Analyst with 2 years of experience in Azure and CrowdStrike. Known for clear communication and reliable delivery.
+
+SKILLS
+Azure, CrowdStrike, Threat Modelling, Nessus, Splunk, NIST CSF, Python, Linux
+
+EXPERIENCE
+SOC Analyst, Loblaw Companies, Waterloo    2025 - Present
+- Automated recurring tasks with Nessus, saving roughly 2 hours per week.
+- Led a team of 6 using Azure and Threat Modelling to deliver a client-facing project on schedule.
+Privacy Analyst, Desjardins, Vancouver    2024 - 2025
+- Mentored 5 junior colleagues and documented best practices for CrowdStrike.
+- Built and maintained CrowdStrike pipelines that reduced reporting time by 42%.
+
+EDUCATION
+B.Sc. Cybersecurity, University of Alberta, 2024
+
+CERTIFICATIONS
+CIPP/C
+
+LANGUAGES
+Conversational Arabic
+
+VOLUNTEERING
+Volunteer, Muslim Students' Association
+
+References available upon request.

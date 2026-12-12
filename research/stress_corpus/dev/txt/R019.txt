@@ -1,0 +1,32 @@
+Krista Kelley
+kristakelley99@gmail.com | (780) 555-0148 | Edmonton, AB
+https://www.linkedin.com/in/krista-kelley-668 | GitHub: github.com/kkelley
+
+PROFESSIONAL SUMMARY
+Results-driven Software Developer with 10 years of experience in Node.js and Redis. Known for clear communication and reliable delivery.
+
+SKILLS
+Node.js, Redis, Figma, Django, Flask, Go, React, PostgreSQL
+
+EXPERIENCE
+Full Stack Developer, Ceridian, Edmonton    2022 - Present
+- Automated recurring tasks with Node.js, saving roughly 2 hours per week.
+- Mentored 2 junior colleagues and documented best practices for Redis.
+Full Stack Developer, Manulife, Toronto    Jan 2018 – Mar 2022
+- Led a team of 7 using React and PostgreSQL to deliver a client-facing project on schedule.
+- Partnered with stakeholders to migrate legacy Django workflows to Redis.
+Software Developer, Wealthsimple, Toronto    Dec 2015 – Jun 2018
+- Built and maintained Node.js pipelines that reduced reporting time by 40%.
+- Improved quality metrics by 20% through process redesign and Redis dashboards.
+
+EDUCATION
+B.Sc. Computer Science, University of Alberta, 2013
+
+CERTIFICATIONS
+Oracle Certified Professional Java
+
+LANGUAGES
+Fluent in Yoruba
+
+REFERENCES
+Dr. Tariq Hamdan, Manager, Wealthsimple – 780.555.0141 – tariq_h@outlook.com

@@ -1,0 +1,30 @@
+Wei Huang
+Email: weihuang90@proton.me
+Phone: 647-555-0157
+Toronto, ON M4W8W3
+GitHub: github.com/whuang
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 10 years of experience in Tableau and Looker. Known for clear communication and reliable delivery.
+
+SKILLS
+Tableau, Looker, Pandas, AWS, Spark, Airflow, Python, Snowflake, Kubernetes
+
+EXPERIENCE
+Data Analyst, Aurora Systems Inc., Mississauga    2024 - Present
+- Act as primary point of contact between operations and the Airflow team.
+- Led a team of 4 using Spark and Snowflake to deliver a client-facing project on schedule.
+Senior Data Engineer, KPMG Canada, Winnipeg    2021 - 2024
+- Partnered with stakeholders to migrate legacy Looker workflows to Snowflake.
+- Mentored 3 junior colleagues and documented best practices for Kubernetes.
+
+EDUCATION
+M.Sc. Data Science, Seneca Polytechnic, 2021
+
+CERTIFICATIONS
+Databricks Certified Associate
+
+LANGUAGES
+Fluent in Yoruba
+
+References available upon request.

@@ -1,0 +1,31 @@
+Rania Al-Sayed
+ral-sayed@gmail.com
+1-431-555-0151
+10 Sherbrooke Road, Apt 1985, Winnipeg, MB R6M 1P2
+LinkedIn: https://linkedin.com/in/rania-al-sayed-336 | GitHub: github.com/ral-sayed
+
+PROFESSIONAL SUMMARY
+Rania is a Data Engineer with 13 years of experience in SQL and Airflow. Known for clear communication and reliable delivery.
+
+SKILLS
+SQL, Airflow, Looker, Python, Pandas, Tableau, Snowflake, Hadoop
+
+EXPERIENCE
+Data Engineer, Desjardins, Saskatoon    2025 - Present
+- Act as primary point of contact between operations and the Python team.
+- Improved quality metrics by 17% through process redesign and Hadoop dashboards.
+Data Analyst, Kinaxis, Mississauga    Jun 2023 – Oct 2025
+- Partnered with stakeholders to migrate legacy Pandas workflows to Looker.
+- Built and maintained Airflow pipelines that reduced reporting time by 19%.
+
+EDUCATION
+M.Sc. Data Science, Ontario Tech University, 2021
+
+CERTIFICATIONS
+Databricks Certified Associate
+
+LANGUAGES
+Conversational Vietnamese
+
+VOLUNTEERING
+Member, Indigenous STEM Circle

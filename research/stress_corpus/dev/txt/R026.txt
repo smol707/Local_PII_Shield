@@ -1,0 +1,34 @@
+Sanjay Chaudhry
+sanjay.chaudhry@yahoo.ca
+587-555-0159
+374 Elm Road, Calgary, AB T8V 7E3
+LinkedIn: linkedin.com/in/sanjay-chaudhry-402 | GitHub: github.com/schaudhry | Portfolio: sanjaychaudhry.dev
+
+PROFESSIONAL SUMMARY
+Sanjay is a Software Developer with 10 years of experience in Kubernetes and PostgreSQL. Known for clear communication and reliable delivery.
+
+SKILLS
+Kubernetes, PostgreSQL, Node.js, Jest, Go, Jira, Rust, Flask, Git
+
+EXPERIENCE
+Backend Engineer, Aurora Systems Inc., Halifax    Oct 2025 – Present
+- Mentored 2 junior colleagues and documented best practices for Go.
+- Automated recurring tasks with Rust, saving roughly 2 hours per week.
+Software Developer, Air Canada, Saskatoon    2022 - 2025
+- Mentored 5 junior colleagues and documented best practices for Go.
+- Improved quality metrics by 31% through process redesign and Rust dashboards.
+
+EDUCATION
+Diploma, Computer Programming, York University, 2020
+
+CERTIFICATIONS
+AWS Certified Developer
+
+LANGUAGES
+Bilingual: English and French
+
+VOLUNTEERING
+Volunteer, Chinese Canadian Youth Centre
+
+REFERENCES
+Ms. Abena Diallo, Manager, Air Canada – 587.555.0102 – adiallo@yahoo.ca

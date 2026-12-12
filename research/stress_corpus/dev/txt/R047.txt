@@ -1,0 +1,37 @@
+Tariq Al-Sayed
+tariq_a@hotmail.com
+902 555 0145
+Halifax, NS B0S1W7
+LinkedIn: https://www.linkedin.com/in/tariq-al-sayed-652 | GitHub: github.com/tal-sayed
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 10 years of experience in Kubernetes and dbt. Known for clear communication and reliable delivery.
+
+SKILLS
+Kubernetes, dbt, Pandas, SQL, Python, Snowflake, Docker, Jenkins, Databricks, Airflow
+
+EXPERIENCE
+Data Analyst, RBC, Waterloo    Mar 2025 – Present
+- Partnered with stakeholders to migrate legacy Pandas workflows to Jenkins.
+- Led a team of 5 using Databricks and Snowflake to deliver a client-facing project on schedule.
+Analytics Engineer, Sun Life, Québec City    2022 - 2025
+- Built and maintained Databricks pipelines that reduced reporting time by 15%.
+- Led a team of 8 using SQL and Pandas to deliver a client-facing project on schedule.
+Senior Data Engineer, Granite Peak Consulting, Halifax    Apr 2021 – May 2022
+- Act as primary point of contact between operations and the Snowflake team.
+- Built and maintained Databricks pipelines that reduced reporting time by 12%.
+
+EDUCATION
+B.Sc. Computer Science, York University, 2020
+
+CERTIFICATIONS
+AWS Certified Data Engineer
+
+LANGUAGES
+Native Spanish speaker
+
+VOLUNTEERING
+Volunteer, Muslim Students' Association
+
+REFERENCES
+Ms. Gilles Vaillancourt, Manager, Granite Peak Consulting – 782 555 0107 – gillesvaillancourt95@icloud.com

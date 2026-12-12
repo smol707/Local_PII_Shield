@@ -1,0 +1,31 @@
+Aarav Gill (he/him)
+aarav.gill@gmail.com
+(782) 555-0120
+483 Harbord Road, Halifax, NS B2Z 4E8
+https://www.linkedin.com/in/aarav-gill-236
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 15 years of experience in Terraform and Spark. Known for clear communication and reliable delivery.
+
+SKILLS
+Terraform, Spark, Looker, SQL, Jenkins, Kafka, AWS, Kubernetes, Airflow
+
+EXPERIENCE
+Data Engineer, Manulife, Calgary    May 2022 – Present
+- Act as primary point of contact between operations and the Looker team.
+- Mentored 4 junior colleagues and documented best practices for Jenkins.
+Data Engineer, Canadian Tire, Montréal    2018 - 2022
+- Improved quality metrics by 26% through process redesign and Looker dashboards.
+- Mentored 2 junior colleagues and documented best practices for AWS.
+Analytics Engineer, Northbridge Labs, Waterloo    2017 - 2018
+- Improved quality metrics by 28% through process redesign and Kafka dashboards.
+- Built and maintained Kafka pipelines that reduced reporting time by 31%.
+
+EDUCATION
+M.Sc. Data Science, Ontario Tech University, 2015
+
+CERTIFICATIONS
+AWS Certified Data Engineer
+
+LANGUAGES
+Conversational Vietnamese

@@ -1,0 +1,26 @@
+Curtis Walker
+curtis.walker@outlook.com | (639) 555-0153 | 2103 Granville Dr, Saskatoon, SK S5N 5N9
+LinkedIn: https://linkedin.com/in/curtis-walker-137 | Portfolio: curtiswalker.dev
+
+PROFESSIONAL SUMMARY
+Curtis is a Data Engineer with 15 years of experience in dbt and Terraform. Known for clear communication and reliable delivery.
+
+SKILLS
+dbt, Terraform, Spark, Pandas, Hadoop, Looker, Jenkins, Airflow, Python, AWS, Tableau
+
+EXPERIENCE
+Data Analyst, Canadian Tire, Calgary    Jun 2023 – Present
+- Led a team of 8 using Python and Spark to deliver a client-facing project on schedule.
+- Built and maintained Tableau pipelines that reduced reporting time by 39%.
+Senior Data Engineer, KPMG Canada, Waterloo    Sep 2021 – Mar 2023
+- Mentored 6 junior colleagues and documented best practices for Airflow.
+- Act as primary point of contact between operations and the Python team.
+Data Engineer, TD Bank, Saskatoon    Nov 2019 – Oct 2021
+- Mentored 8 junior colleagues and documented best practices for dbt.
+- Improved quality metrics by 32% through process redesign and Spark dashboards.
+
+EDUCATION
+B.Sc. Computer Science, University of British Columbia, 2017
+
+CERTIFICATIONS
+AWS Certified Data Engineer

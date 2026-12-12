@@ -1,0 +1,30 @@
+Mohammed Farouk
+mohammed.farouk@yahoo.ca
+1-226-555-0148
+Waterloo, ON
+LinkedIn: https://www.linkedin.com/in/mohammed-farouk-207 | GitHub: github.com/mfarouk
+
+PROFESSIONAL SUMMARY
+Results-driven Data Engineer with 2 years of experience in Snowflake and Docker. Known for clear communication and reliable delivery.
+
+SKILLS
+Snowflake, Docker, Spark, Pandas, Jenkins, Looker, Kafka, dbt, Airflow
+
+EXPERIENCE
+Senior Data Engineer, Granite Peak Consulting, Vancouver    Sep 2022 – Present
+- Improved quality metrics by 44% through process redesign and Snowflake dashboards.
+- Partnered with stakeholders to migrate legacy Snowflake workflows to Docker.
+Senior Data Engineer, KPMG Canada, Waterloo    2019 - 2022
+- Led a team of 2 using Looker and dbt to deliver a client-facing project on schedule.
+- Built and maintained Docker pipelines that reduced reporting time by 45%.
+
+EDUCATION
+M.Sc. Data Science, University of Alberta, 2017
+
+CERTIFICATIONS
+Databricks Certified Associate
+
+VOLUNTEERING
+Member, Black Professionals in Tech Network
+
+References available upon request.

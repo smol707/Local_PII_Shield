@@ -1,0 +1,34 @@
+ANANYA GILL
+agill@gmail.com
+1-825-555-0149
+Edmonton, AB T6H 1A4
+linkedin.com/in/ananya-gill-391 | GitHub: github.com/agill
+Date of Birth: Mar 28, 1976
+
+PROFESSIONAL SUMMARY
+Ananya is a Software Developer with 11 years of experience in Rust and Ruby. Known for clear communication and reliable delivery.
+
+SKILLS
+Rust, Ruby, Jest, Kubernetes, Docker, Jira, Redis, Go, TypeScript, Java, GraphQL
+
+EXPERIENCE
+Full Stack Developer, RBC, Mississauga    Dec 2024 – Present
+- Built and maintained Jira pipelines that reduced reporting time by 18%.
+- Automated recurring tasks with Kubernetes, saving roughly 3 hours per week.
+Full Stack Developer, Bell Canada, Halifax    2020 - 2024
+- Built and maintained Docker pipelines that reduced reporting time by 14%.
+- Improved quality metrics by 45% through process redesign and Redis dashboards.
+
+EDUCATION
+B.Sc. Computer Science, University of Manitoba, 2020
+
+CERTIFICATIONS
+Oracle Certified Professional Java
+
+LANGUAGES
+Fluent in Punjabi and English
+
+VOLUNTEERING
+Member, Black Professionals in Tech Network
+
+References available upon request.

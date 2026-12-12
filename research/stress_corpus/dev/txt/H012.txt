@@ -1,0 +1,6 @@
+Zhang Wei (David)
+david.zhang.wei@gmail.com | 778-555-0190
+github.com/dzhangwei
+
+SKILLS
+Kubernetes, Terraform, Helm
