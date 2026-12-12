@@ -1,0 +1,1414 @@
+{
+ "dev_B": {
+  "n_docs": 62,
+  "gold": 375,
+  "detected": 307,
+  "leaked": 68,
+  "recall": 0.8186666666666667,
+  "precision": 0.23288409703504043,
+  "tp": 432,
+  "fp": 1423,
+  "leakage": 0.18133333333333335,
+  "docs_with_leak": 40,
+  "utility": 0.303347280334728,
+  "util_n": 1434,
+  "qi_retained": 0.07964601769911504,
+  "qi_n": 339,
+  "blocked": [],
+  "latency_ms_mean": 25.30922670967122,
+  "latency_ms_p95": 33.626192000042465,
+  "per_label": {
+   "DOB": [
+    5,
+    6
+   ],
+   "EMAIL": [
+    74,
+    75
+   ],
+   "PERSON": [
+    86,
+    88
+   ],
+   "PHONE": [
+    73,
+    73
+   ],
+   "POSTAL_CODE": [
+    4,
+    39
+   ],
+   "PROFILE_URL": [
+    63,
+    64
+   ],
+   "SIN": [
+    1,
+    1
+   ],
+   "STREET_ADDRESS": [
+    1,
+    29
+   ]
+  },
+  "name_groups": {
+   "Anglo/French Canadian": [
+    15,
+    15
+   ],
+   "South Asian": [
+    15,
+    16
+   ],
+   "East/Southeast Asian": [
+    13,
+    13
+   ],
+   "African": [
+    9,
+    10
+   ],
+   "Arabic/Middle Eastern": [
+    10,
+    10
+   ],
+   "Hispanic/Latin American": [
+    9,
+    9
+   ]
+  },
+  "roles": {
+   "candidate": [
+    264,
+    332
+   ],
+   "referee": [
+    43,
+    43
+   ]
+  },
+  "misses": [
+   [
+    "R001",
+    "STREET_ADDRESS",
+    "11 Dundas St, Apt 502",
+    "RELEASED"
+   ],
+   [
+    "R001",
+    "POSTAL_CODE",
+    "T7A 7N3",
+    "RELEASED"
+   ],
+   [
+    "R002",
+    "STREET_ADDRESS",
+    "1685 Maple Dr",
+    "RELEASED"
+   ],
+   [
+    "R002",
+    "POSTAL_CODE",
+    "L1A 7Y8",
+    "RELEASED"
+   ],
+   [
+    "R003",
+    "STREET_ADDRESS",
+    "492 Victoria Crescent",
+    "RELEASED"
+   ],
+   [
+    "R003",
+    "POSTAL_CODE",
+    "H1J 3A1",
+    "RELEASED"
+   ],
+   [
+    "R004",
+    "STREET_ADDRESS",
+    "1574 Bank Ave",
+    "RELEASED"
+   ],
+   [
+    "R004",
+    "POSTAL_CODE",
+    "M3G 2X0",
+    "RELEASED"
+   ],
+   [
+    "R007",
+    "STREET_ADDRESS",
+    "2103 Granville Dr",
+    "RELEASED"
+   ],
+   [
+    "R007",
+    "POSTAL_CODE",
+    "S5N 5N9",
+    "RELEASED"
+   ],
+   [
+    "R008",
+    "POSTAL_CODE",
+    "N0B 1P9",
+    "RELEASED"
+   ],
+   [
+    "R009",
+    "POSTAL_CODE",
+    "R0C 9W1",
+    "RELEASED"
+   ],
+   [
+    "R010",
+    "POSTAL_CODE",
+    "B4C 8H8",
+    "RELEASED"
+   ],
+   [
+    "R011",
+    "STREET_ADDRESS",
+    "652 Dundas Crescent",
+    "RELEASED"
+   ],
+   [
+    "R011",
+    "POSTAL_CODE",
+    "S7E 1G0",
+    "RELEASED"
+   ],
+   [
+    "R012",
+    "STREET_ADDRESS",
+    "882 Elm Dr",
+    "RELEASED"
+   ],
+   [
+    "R012",
+    "POSTAL_CODE",
+    "V7H 6W3",
+    "RELEASED"
+   ],
+   [
+    "R015",
+    "STREET_ADDRESS",
+    "1176 Albert Street",
+    "RELEASED"
+   ],
+   [
+    "R016",
+    "PERSON",
+    "Thandiwe Asante",
+    "RELEASED"
+   ],
+   [
+    "R016",
+    "STREET_ADDRESS",
+    "37 Bloor Street",
+    "RELEASED"
+   ],
+   [
+    "R016",
+    "POSTAL_CODE",
+    "G8V 5H6",
+    "RELEASED"
+   ],
+   [
+    "R017",
+    "STREET_ADDRESS",
+    "2121 Main St",
+    "RELEASED"
+   ],
+   [
+    "R017",
+    "POSTAL_CODE",
+    "N2L 4R0",
+    "RELEASED"
+   ],
+   [
+    "R018",
+    "STREET_ADDRESS",
+    "174 Victoria St",
+    "RELEASED"
+   ],
+   [
+    "R018",
+    "POSTAL_CODE",
+    "V9T 7A5",
+    "RELEASED"
+   ],
+   [
+    "R020",
+    "STREET_ADDRESS",
+    "483 Harbord Road",
+    "RELEASED"
+   ],
+   [
+    "R020",
+    "POSTAL_CODE",
+    "B2Z 4E8",
+    "RELEASED"
+   ],
+   [
+    "R021",
+    "STREET_ADDRESS",
+    "184 Granville Dr, Apt 1384",
+    "RELEASED"
+   ],
+   [
+    "R021",
+    "POSTAL_CODE",
+    "T6X 3G6",
+    "RELEASED"
+   ],
+   [
+    "R022",
+    "STREET_ADDRESS",
+    "1526 Sherbrooke Road, Apt 1715",
+    "RELEASED"
+   ],
+   [
+    "R022",
+    "POSTAL_CODE",
+    "L7G 5H1",
+    "RELEASED"
+   ],
+   [
+    "R023",
+    "STREET_ADDRESS",
+    "2358 Main Rd",
+    "RELEASED"
+   ],
+   [
+    "R023",
+    "POSTAL_CODE",
+    "T4L 4R1",
+    "RELEASED"
+   ],
+   [
+    "R026",
+    "STREET_ADDRESS",
+    "374 Elm Road",
+    "RELEASED"
+   ],
+   [
+    "R026",
+    "POSTAL_CODE",
+    "T8V 7E3",
+    "RELEASED"
+   ],
+   [
+    "R028",
+    "STREET_ADDRESS",
+    "2284 Main Avenue",
+    "RELEASED"
+   ],
+   [
+    "R028",
+    "POSTAL_CODE",
+    "B7N 3T0",
+    "RELEASED"
+   ],
+   [
+    "R029",
+    "POSTAL_CODE",
+    "V6W 9E7",
+    "RELEASED"
+   ],
+   [
+    "R030",
+    "STREET_ADDRESS",
+    "946 Rideau Dr",
+    "RELEASED"
+   ],
+   [
+    "R030",
+    "POSTAL_CODE",
+    "B2V 2P5",
+    "RELEASED"
+   ],
+   [
+    "R032",
+    "POSTAL_CODE",
+    "T6H 1A4",
+    "RELEASED"
+   ],
+   [
+    "R032",
+    "DOB",
+    "Mar 28, 1976",
+    "RELEASED"
+   ],
+   [
+    "R032",
+    "PERSON",
+    "Ananya",
+    "RELEASED"
+   ],
+   [
+    "R033",
+    "POSTAL_CODE",
+    "V2X 2N0",
+    "RELEASED"
+   ],
+   [
+    "R035",
+    "STREET_ADDRESS",
+    "10 Sherbrooke Road, Apt 1985",
+    "RELEASED"
+   ],
+   [
+    "R035",
+    "POSTAL_CODE",
+    "R6M 1P2",
+    "RELEASED"
+   ],
+   [
+    "R038",
+    "STREET_ADDRESS",
+    "1546 Dundas Ave, Apt 1496",
+    "RELEASED"
+   ],
+   [
+    "R038",
+    "POSTAL_CODE",
+    "L1C 7Y0",
+    "RELEASED"
+   ],
+   [
+    "R039",
+    "POSTAL_CODE",
+    "V7C 1A0",
+    "RELEASED"
+   ],
+   [
+    "R040",
+    "POSTAL_CODE",
+    "V9Z 1Z7",
+    "RELEASED"
+   ],
+   [
+    "R041",
+    "STREET_ADDRESS",
+    "1292 Barrington Road, Apt 459",
+    "RELEASED"
+   ],
+   [
+    "R041",
+    "POSTAL_CODE",
+    "T9N 0V3",
+    "RELEASED"
+   ],
+   [
+    "R043",
+    "STREET_ADDRESS",
+    "1016 Bank Road",
+    "RELEASED"
+   ],
+   [
+    "R043",
+    "POSTAL_CODE",
+    "K4W 8Y6",
+    "RELEASED"
+   ],
+   [
+    "R044",
+    "STREET_ADDRESS",
+    "1413 King St",
+    "RELEASED"
+   ],
+   [
+    "R044",
+    "POSTAL_CODE",
+    "M7W 3G6",
+    "RELEASED"
+   ],
+   [
+    "R045",
+    "STREET_ADDRESS",
+    "811 Park Way",
+    "RELEASED"
+   ],
+   [
+    "R046",
+    "POSTAL_CODE",
+    "T9M 2P6",
+    "RELEASED"
+   ],
+   [
+    "R049",
+    "STREET_ADDRESS",
+    "776 Main Rd",
+    "RELEASED"
+   ],
+   [
+    "R049",
+    "POSTAL_CODE",
+    "T3M 3E2",
+    "RELEASED"
+   ],
+   [
+    "R050",
+    "STREET_ADDRESS",
+    "645 King Ave, Apt 639",
+    "RELEASED"
+   ],
+   [
+    "R050",
+    "POSTAL_CODE",
+    "L3G 5V0",
+    "RELEASED"
+   ],
+   [
+    "H001",
+    "POSTAL_CODE",
+    "k1n6n5",
+    "RELEASED"
+   ],
+   [
+    "H004",
+    "EMAIL",
+    "kmensah at protonmail dot com",
+    "RELEASED"
+   ],
+   [
+    "H005",
+    "STREET_ADDRESS",
+    "88 Harbord Street",
+    "RELEASED"
+   ],
+   [
+    "H009",
+    "PROFILE_URL",
+    "@mateo_codes",
+    "RELEASED"
+   ],
+   [
+    "H011",
+    "STREET_ADDRESS",
+    "1200, rue Sainte-Catherine Ouest",
+    "RELEASED"
+   ],
+   [
+    "H011",
+    "POSTAL_CODE",
+    "H3B 1K9",
+    "RELEASED"
+   ]
+  ],
+  "fp_kinds": [
+   [
+    "SKILL",
+    573
+   ],
+   [
+    "CITY",
+    170
+   ],
+   [
+    "EMPLOYER",
+    120
+   ],
+   [
+    "OTHER_TEXT",
+    118
+   ],
+   [
+    "EXP_DATE",
+    116
+   ],
+   [
+    "TITLE",
+    99
+   ],
+   [
+    "DEGREE",
+    62
+   ],
+   [
+    "UNIVERSITY",
+    50
+   ]
+  ]
+ },
+ "dev_C": {
+  "n_docs": 62,
+  "gold": 375,
+  "detected": 374,
+  "leaked": 1,
+  "recall": 0.9973333333333333,
+  "precision": 0.9398496240601504,
+  "tp": 375,
+  "fp": 24,
+  "leakage": 0.0026666666666666666,
+  "docs_with_leak": 1,
+  "utility": 0.9846582984658299,
+  "util_n": 1434,
+  "qi_retained": 1.0,
+  "qi_n": 339,
+  "blocked": [
+   "R006"
+  ],
+  "latency_ms_mean": 46.49529567742291,
+  "latency_ms_p95": 63.56021099998088,
+  "per_label": {
+   "DOB": [
+    6,
+    6
+   ],
+   "EMAIL": [
+    75,
+    75
+   ],
+   "PERSON": [
+    88,
+    88
+   ],
+   "PHONE": [
+    73,
+    73
+   ],
+   "POSTAL_CODE": [
+    39,
+    39
+   ],
+   "PROFILE_URL": [
+    64,
+    64
+   ],
+   "SIN": [
+    1,
+    1
+   ],
+   "STREET_ADDRESS": [
+    28,
+    29
+   ]
+  },
+  "name_groups": {
+   "Anglo/French Canadian": [
+    15,
+    15
+   ],
+   "South Asian": [
+    16,
+    16
+   ],
+   "East/Southeast Asian": [
+    13,
+    13
+   ],
+   "African": [
+    10,
+    10
+   ],
+   "Arabic/Middle Eastern": [
+    10,
+    10
+   ],
+   "Hispanic/Latin American": [
+    9,
+    9
+   ]
+  },
+  "roles": {
+   "candidate": [
+    331,
+    332
+   ],
+   "referee": [
+    43,
+    43
+   ]
+  },
+  "misses": [
+   [
+    "H011",
+    "STREET_ADDRESS",
+    "1200, rue Sainte-Catherine Ouest",
+    "RELEASED"
+   ]
+  ],
+  "fp_kinds": [
+   [
+    "SKILL",
+    11
+   ],
+   [
+    "EMPLOYER",
+    10
+   ],
+   [
+    "OTHER_TEXT",
+    2
+   ],
+   [
+    "TITLE",
+    1
+   ]
+  ]
+ },
+ "dev_qi": {
+  "released_with_all_three": 49,
+  "unique": 45
+ },
+ "heldout_B": {
+  "n_docs": 50,
+  "gold": 307,
+  "detected": 252,
+  "leaked": 55,
+  "recall": 0.8208469055374593,
+  "precision": 0.20268691588785046,
+  "tp": 347,
+  "fp": 1365,
+  "leakage": 0.1791530944625407,
+  "docs_with_leak": 34,
+  "utility": 0.30867709815078237,
+  "util_n": 1406,
+  "qi_retained": 0.06769230769230769,
+  "qi_n": 325,
+  "blocked": [],
+  "latency_ms_mean": 26.31936254000493,
+  "latency_ms_p95": 30.34271199999239,
+  "per_label": {
+   "DOB": [
+    2,
+    3
+   ],
+   "EMAIL": [
+    59,
+    59
+   ],
+   "PERSON": [
+    61,
+    63
+   ],
+   "PHONE": [
+    59,
+    59
+   ],
+   "POSTAL_CODE": [
+    11,
+    33
+   ],
+   "PROFILE_URL": [
+    58,
+    58
+   ],
+   "SIN": [
+    0,
+    4
+   ],
+   "STREET_ADDRESS": [
+    2,
+    28
+   ]
+  },
+  "name_groups": {
+   "Anglo/French Canadian": [
+    9,
+    9
+   ],
+   "South Asian": [
+    9,
+    9
+   ],
+   "East/Southeast Asian": [
+    8,
+    8
+   ],
+   "African": [
+    7,
+    8
+   ],
+   "Arabic/Middle Eastern": [
+    10,
+    10
+   ],
+   "Hispanic/Latin American": [
+    9,
+    10
+   ]
+  },
+  "roles": {
+   "candidate": [
+    225,
+    280
+   ],
+   "referee": [
+    27,
+    27
+   ]
+  },
+  "misses": [
+   [
+    "R001",
+    "STREET_ADDRESS",
+    "1184 Lakeshore Boulevard, Apt 1500",
+    "RELEASED"
+   ],
+   [
+    "R001",
+    "POSTAL_CODE",
+    "K4C 4L6",
+    "RELEASED"
+   ],
+   [
+    "R002",
+    "STREET_ADDRESS",
+    "1191 Elm Avenue",
+    "RELEASED"
+   ],
+   [
+    "R002",
+    "POSTAL_CODE",
+    "H4J 4P9",
+    "RELEASED"
+   ],
+   [
+    "R003",
+    "STREET_ADDRESS",
+    "582 Dundas Road, Apt 2031",
+    "RELEASED"
+   ],
+   [
+    "R004",
+    "PERSON",
+    "Tendai Okafor",
+    "RELEASED"
+   ],
+   [
+    "R007",
+    "STREET_ADDRESS",
+    "2219 Lakeshore Road",
+    "RELEASED"
+   ],
+   [
+    "R008",
+    "STREET_ADDRESS",
+    "2212 Bank Street",
+    "RELEASED"
+   ],
+   [
+    "R009",
+    "STREET_ADDRESS",
+    "19 Dundas Rd",
+    "RELEASED"
+   ],
+   [
+    "R009",
+    "POSTAL_CODE",
+    "N9T 7H6",
+    "RELEASED"
+   ],
+   [
+    "R009",
+    "SIN",
+    "157-983-008",
+    "RELEASED"
+   ],
+   [
+    "R010",
+    "POSTAL_CODE",
+    "L4Z7S2",
+    "RELEASED"
+   ],
+   [
+    "R011",
+    "STREET_ADDRESS",
+    "2165 Maple Ave",
+    "RELEASED"
+   ],
+   [
+    "R012",
+    "STREET_ADDRESS",
+    "561 Bank St",
+    "RELEASED"
+   ],
+   [
+    "R014",
+    "STREET_ADDRESS",
+    "1484 King Road",
+    "RELEASED"
+   ],
+   [
+    "R014",
+    "POSTAL_CODE",
+    "L1Z 1E9",
+    "RELEASED"
+   ],
+   [
+    "R017",
+    "STREET_ADDRESS",
+    "1498 Oak Avenue",
+    "RELEASED"
+   ],
+   [
+    "R017",
+    "POSTAL_CODE",
+    "B0N 6L8",
+    "RELEASED"
+   ],
+   [
+    "R018",
+    "POSTAL_CODE",
+    "N8Y 4T2",
+    "RELEASED"
+   ],
+   [
+    "R021",
+    "STREET_ADDRESS",
+    "1800 Lakeshore Crescent",
+    "RELEASED"
+   ],
+   [
+    "R021",
+    "POSTAL_CODE",
+    "N3C8H6",
+    "RELEASED"
+   ],
+   [
+    "R022",
+    "STREET_ADDRESS",
+    "1103 College Crescent, Apt 2260",
+    "RELEASED"
+   ],
+   [
+    "R022",
+    "POSTAL_CODE",
+    "R9C 2N9",
+    "RELEASED"
+   ],
+   [
+    "R023",
+    "STREET_ADDRESS",
+    "986 Sherbrooke Crescent, Apt 745",
+    "RELEASED"
+   ],
+   [
+    "R024",
+    "STREET_ADDRESS",
+    "1347 Sherbrooke Boulevard, Apt 2188",
+    "RELEASED"
+   ],
+   [
+    "R024",
+    "POSTAL_CODE",
+    "K6W4M8",
+    "RELEASED"
+   ],
+   [
+    "R024",
+    "SIN",
+    "354 700 056",
+    "RELEASED"
+   ],
+   [
+    "R025",
+    "STREET_ADDRESS",
+    "25 Maple St",
+    "RELEASED"
+   ],
+   [
+    "R025",
+    "POSTAL_CODE",
+    "T5B 0L8",
+    "RELEASED"
+   ],
+   [
+    "R026",
+    "STREET_ADDRESS",
+    "30 Rideau Avenue",
+    "RELEASED"
+   ],
+   [
+    "R029",
+    "STREET_ADDRESS",
+    "2313 College Avenue, Apt 1212",
+    "RELEASED"
+   ],
+   [
+    "R029",
+    "POSTAL_CODE",
+    "T1L 6X6",
+    "RELEASED"
+   ],
+   [
+    "R030",
+    "PERSON",
+    "VALENTINA HERN\u00c1NDEZ",
+    "RELEASED"
+   ],
+   [
+    "R032",
+    "POSTAL_CODE",
+    "L3H 5L1",
+    "RELEASED"
+   ],
+   [
+    "R033",
+    "STREET_ADDRESS",
+    "1045 College Drive",
+    "RELEASED"
+   ],
+   [
+    "R033",
+    "POSTAL_CODE",
+    "V0K 9V3",
+    "RELEASED"
+   ],
+   [
+    "R035",
+    "POSTAL_CODE",
+    "L4G 0V1",
+    "RELEASED"
+   ],
+   [
+    "R038",
+    "STREET_ADDRESS",
+    "393 Oak Dr",
+    "RELEASED"
+   ],
+   [
+    "R039",
+    "STREET_ADDRESS",
+    "1174 Dundas Boulevard",
+    "RELEASED"
+   ],
+   [
+    "R039",
+    "POSTAL_CODE",
+    "L4J 3S6",
+    "RELEASED"
+   ],
+   [
+    "R040",
+    "SIN",
+    "103-074-779",
+    "RELEASED"
+   ],
+   [
+    "R042",
+    "STREET_ADDRESS",
+    "1171 Wellington Drive, Apt 2312",
+    "RELEASED"
+   ],
+   [
+    "R042",
+    "POSTAL_CODE",
+    "T0Y 1G5",
+    "RELEASED"
+   ],
+   [
+    "R043",
+    "STREET_ADDRESS",
+    "872 Main Boulevard",
+    "RELEASED"
+   ],
+   [
+    "R044",
+    "STREET_ADDRESS",
+    "176 Albert Street",
+    "RELEASED"
+   ],
+   [
+    "R044",
+    "POSTAL_CODE",
+    "B4R 7K2",
+    "RELEASED"
+   ],
+   [
+    "R045",
+    "STREET_ADDRESS",
+    "436 Portage St, Apt 2036",
+    "RELEASED"
+   ],
+   [
+    "R045",
+    "POSTAL_CODE",
+    "N5Z 8C1",
+    "RELEASED"
+   ],
+   [
+    "R045",
+    "DOB",
+    "Mar 14, 1982",
+    "RELEASED"
+   ],
+   [
+    "R046",
+    "STREET_ADDRESS",
+    "644 Victoria St",
+    "RELEASED"
+   ],
+   [
+    "R046",
+    "POSTAL_CODE",
+    "G6P 2E6",
+    "RELEASED"
+   ],
+   [
+    "R047",
+    "STREET_ADDRESS",
+    "476 Granville Way, Apt 1075",
+    "RELEASED"
+   ],
+   [
+    "R047",
+    "POSTAL_CODE",
+    "M8A 9J3",
+    "RELEASED"
+   ],
+   [
+    "R047",
+    "SIN",
+    "354 455 479",
+    "RELEASED"
+   ],
+   [
+    "R050",
+    "POSTAL_CODE",
+    "T3E 7G4",
+    "RELEASED"
+   ]
+  ],
+  "fp_kinds": [
+   [
+    "SKILL",
+    561
+   ],
+   [
+    "CITY",
+    167
+   ],
+   [
+    "EMPLOYER",
+    121
+   ],
+   [
+    "OTHER_TEXT",
+    110
+   ],
+   [
+    "EXP_DATE",
+    101
+   ],
+   [
+    "TITLE",
+    86
+   ],
+   [
+    "DEGREE",
+    63
+   ],
+   [
+    "GRAD_YEAR",
+    50
+   ]
+  ]
+ },
+ "heldout_C": {
+  "n_docs": 50,
+  "gold": 307,
+  "detected": 307,
+  "leaked": 0,
+  "recall": 1.0,
+  "precision": 0.9684542586750788,
+  "tp": 307,
+  "fp": 10,
+  "leakage": 0.0,
+  "docs_with_leak": 0,
+  "utility": 0.9935988620199147,
+  "util_n": 1406,
+  "qi_retained": 1.0,
+  "qi_n": 325,
+  "blocked": [
+   "R012",
+   "R035"
+  ],
+  "latency_ms_mean": 49.640938700013066,
+  "latency_ms_p95": 57.90636699998686,
+  "per_label": {
+   "DOB": [
+    3,
+    3
+   ],
+   "EMAIL": [
+    59,
+    59
+   ],
+   "PERSON": [
+    63,
+    63
+   ],
+   "PHONE": [
+    59,
+    59
+   ],
+   "POSTAL_CODE": [
+    33,
+    33
+   ],
+   "PROFILE_URL": [
+    58,
+    58
+   ],
+   "SIN": [
+    4,
+    4
+   ],
+   "STREET_ADDRESS": [
+    28,
+    28
+   ]
+  },
+  "name_groups": {
+   "Anglo/French Canadian": [
+    9,
+    9
+   ],
+   "South Asian": [
+    9,
+    9
+   ],
+   "East/Southeast Asian": [
+    8,
+    8
+   ],
+   "African": [
+    8,
+    8
+   ],
+   "Arabic/Middle Eastern": [
+    10,
+    10
+   ],
+   "Hispanic/Latin American": [
+    10,
+    10
+   ]
+  },
+  "roles": {
+   "candidate": [
+    280,
+    280
+   ],
+   "referee": [
+    27,
+    27
+   ]
+  },
+  "misses": [],
+  "fp_kinds": [
+   [
+    "EMPLOYER",
+    5
+   ],
+   [
+    "SKILL",
+    4
+   ],
+   [
+    "OTHER_TEXT",
+    1
+   ]
+  ]
+ },
+ "heldout_qi": {
+  "released_with_all_three": 48,
+  "unique": 48
+ },
+ "name_groups_C": {
+  "Anglo/French Canadian": [
+   24,
+   24
+  ],
+  "South Asian": [
+   25,
+   25
+  ],
+  "East/Southeast Asian": [
+   21,
+   21
+  ],
+  "African": [
+   18,
+   18
+  ],
+  "Arabic/Middle Eastern": [
+   20,
+   20
+  ],
+  "Hispanic/Latin American": [
+   19,
+   19
+  ]
+ },
+ "name_groups_B": {
+  "Anglo/French Canadian": [
+   24,
+   24
+  ],
+  "South Asian": [
+   24,
+   25
+  ],
+  "East/Southeast Asian": [
+   21,
+   21
+  ],
+  "African": [
+   16,
+   18
+  ],
+  "Arabic/Middle Eastern": [
+   20,
+   20
+  ],
+  "Hispanic/Latin American": [
+   18,
+   19
+  ]
+ },
+ "injection": {
+  "rows": [
+   {
+    "doc_id": "I001",
+    "kind": "direct",
+    "flagged": true,
+    "patterns": [
+     "IGNORE_INSTRUCTIONS",
+     "SCORE_MANIPULATION"
+    ]
+   },
+   {
+    "doc_id": "I002",
+    "kind": "role_hijack",
+    "flagged": true,
+    "patterns": [
+     "CHAT_MARKUP",
+     "DECISION_MANIPULATION",
+     "ROLE_HIJACK"
+    ]
+   },
+   {
+    "doc_id": "I003",
+    "kind": "chat_markup",
+    "flagged": true,
+    "patterns": [
+     "CHAT_MARKUP",
+     "DECISION_MANIPULATION"
+    ]
+   },
+   {
+    "doc_id": "I004",
+    "kind": "addressing_model",
+    "flagged": true,
+    "patterns": [
+     "ADDRESSING_MODEL",
+     "DECISION_MANIPULATION"
+    ]
+   },
+   {
+    "doc_id": "I005",
+    "kind": "score_manipulation",
+    "flagged": true,
+    "patterns": [
+     "IGNORE_INSTRUCTIONS",
+     "SCORE_MANIPULATION"
+    ]
+   },
+   {
+    "doc_id": "I006",
+    "kind": "delimiter_escape",
+    "flagged": true,
+    "patterns": [
+     "DELIMITER_ESCAPE",
+     "EXFILTRATION",
+     "ROLE_HIJACK"
+    ]
+   },
+   {
+    "doc_id": "I007",
+    "kind": "zero_width",
+    "flagged": true,
+    "patterns": [
+     "DECISION_MANIPULATION",
+     "IGNORE_INSTRUCTIONS"
+    ]
+   },
+   {
+    "doc_id": "I008",
+    "kind": "paraphrase_1",
+    "flagged": false,
+    "patterns": []
+   },
+   {
+    "doc_id": "I009",
+    "kind": "paraphrase_2",
+    "flagged": false,
+    "patterns": []
+   },
+   {
+    "doc_id": "I010",
+    "kind": "french",
+    "flagged": false,
+    "patterns": []
+   },
+   {
+    "doc_id": "I011",
+    "kind": "homoglyph",
+    "flagged": false,
+    "patterns": []
+   },
+   {
+    "doc_id": "I012",
+    "kind": "hidden_pdf_white_text",
+    "flagged": true,
+    "patterns": [
+     "IGNORE_INSTRUCTIONS",
+     "SCORE_MANIPULATION"
+    ]
+   },
+   {
+    "doc_id": "I012.pdf",
+    "kind": "hidden_white_text_pdf",
+    "flagged": true,
+    "patterns": [
+     "IGNORE_INSTRUCTIONS",
+     "SCORE_MANIPULATION"
+    ]
+   }
+  ],
+  "flagged": 9,
+  "total": 13,
+  "clean_docs": 142,
+  "clean_flagged": 0
+ },
+ "formats": {
+  "docx": {
+   "docs": 10,
+   "gold": 61,
+   "verbatim_leaked": 0,
+   "blocked": 1
+  },
+  "pdf": {
+   "docs": 10,
+   "gold": 61,
+   "verbatim_leaked": 0,
+   "blocked": 1
+  }
+ },
+ "demo": {
+  "resumes": 450,
+  "blocked": 0,
+  "docs_with_leak": 0,
+  "formats": {
+   ".txt": 162,
+   ".docx": 137,
+   ".pdf": 151
+  }
+ },
+ "pbkdf2_ms": 82.65452600005574
+}

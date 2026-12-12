@@ -1,0 +1,4 @@
+configuration,precision,recall,f1,residual_labelled_pii_rate,released_documents,blocked_documents,utility_retention,mean_latency_ms,labelled_pii_spans_released,labelled_pii_spans_leaked
+A_no_filter,N/A,0.0,N/A,1.0,30,0,1.0,0.0,150,150
+B_presidio_single_pass,0.2883,0.64,0.3975,0.36,30,0,0.3561,12.72,150,54
+C_custom_two_pass,1.0,1.0,1.0,0.0,30,0,1.0,21.66,150,0
