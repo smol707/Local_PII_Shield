@@ -1,0 +1,13 @@
+[server]
+address = "127.0.0.1"        # only this computer can open the app; never 0.0.0.0
+headless = true
+maxUploadSize = 10           # MB; matches the 10 MB limit in extract.py and the UI note
+enableCORS = true
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false     # Streamlit sends usage statistics by default; off for a privacy tool
+serverAddress = "127.0.0.1"
+
+[client]
+toolbarMode = "minimal"      # hides the Deploy button
